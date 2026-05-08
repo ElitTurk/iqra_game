@@ -1,0 +1,36 @@
+[gd_scene load_steps=6 format=3 uid="uid://dml74xz8n5y3l"]
+
+[ext_resource type="Script" path="res://scenes/enemies/EnemyBase.gd" id="1"]
+[ext_resource type="Script" path="res://scenes/enemies/EnemyAI.gd" id="2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xyz78"]
+radius = 20.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uv123"]
+radius = 20.0
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qrs456"]
+
+[node name="EnemyBase" type="Node2D"]
+script = res://scenes/enemies/EnemyBase.gd
+enemy_type = "zulmani"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(1.5, 1.5)
+self_modulate = Color.RED
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_xyz78")
+
+[node name="Hitbox" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("CircleShape2D_uv123")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+anim_libs = {
+"": SubResource("AnimationLibrary_qrs456")
+}
+
+[node name="EnemyAI" type="Node" parent="."]
+script = res://scenes/enemies/EnemyAI.gd

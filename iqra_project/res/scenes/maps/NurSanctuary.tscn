@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://s8t9u0v1w2x3"]
+
+[ext_resource type="Script" path="res://scenes/maps/NurSanctuary.gd" id="1"]
+
+[node name="NurSanctuary" type="Node2D"]
+script = res://scenes/maps/NurSanctuary.gd

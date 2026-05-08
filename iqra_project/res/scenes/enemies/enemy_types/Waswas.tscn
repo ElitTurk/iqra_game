@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://m2n3o4p5q6r7"]
+
+[ext_resource type="Script" path="res://scenes/enemies/enemy_types/Waswas.gd" id="1"]
+
+[node name="Waswas" type="Node2D"]
+script = res://scenes/enemies/enemy_types/Waswas.gd

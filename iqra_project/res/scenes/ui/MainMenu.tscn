@@ -1,0 +1,40 @@
+[gd_scene load_steps=2 format=3 uid="uid://bp8nmxy1y5kd6"]
+
+[ext_resource type="Script" path="res://scenes/ui/MainMenu.gd" id="1"]
+
+[node name="MainMenu" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = res://scenes/ui/MainMenu.gd
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -100.0
+offset_right = 100.0
+offset_bottom = 100.0
+alignment = 1
+
+[node name="Title" type="Label" parent="VBoxContainer"]
+text = "IQRA - Bilginin Savaşı"
+custom_font_sizes/font_size = 48
+alignment = 1
+
+[node name="StartButton" type="Button" parent="VBoxContainer"]
+text = "Oyunu Başlat"
+custom_font_sizes/font_size = 24
+
+[node name="LoadButton" type="Button" parent="VBoxContainer"]
+text = "Oyunu Yükle"
+custom_font_sizes/font_size = 24
+
+[node name="SettingsButton" type="Button" parent="VBoxContainer"]
+text = "Ayarlar"
+custom_font_sizes/font_size = 24
+
+[node name="ExitButton" type="Button" parent="VBoxContainer"]
+text = "Çıkış"
+custom_font_sizes/font_size = 24

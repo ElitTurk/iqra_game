@@ -1,0 +1,33 @@
+[gd_scene load_steps=2 format=3 uid="uid://d3xqgz2fj9qhm"]
+
+[ext_resource type="Script" path="res://scenes/ui/InventoryPanel.gd" id="1"]
+
+[node name="InventoryPanel" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = res://scenes/ui/InventoryPanel.gd
+
+[node name="Title" type="Label" parent="."]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 410.0
+offset_bottom = 40.0
+text = "Inventory"
+custom_font_sizes/font_size = 32
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+offset_left = 10.0
+offset_top = 50.0
+offset_right = 410.0
+offset_bottom = 710.0
+
+[node name="GridContainer" type="GridContainer" parent="ScrollContainer"]
+columns = 3
+
+[node name="ItemDetail" type="Label" parent="."]
+offset_left = 420.0
+offset_top = 50.0
+offset_right = 1270.0
+offset_bottom = 710.0
+text = "Select an item"
+custom_font_sizes/font_size = 20

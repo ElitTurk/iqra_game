@@ -1,0 +1,39 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="IQRA - Bilginin Savaşı"
+config/description="2.5D İslamic Mystic Action RPG"
+config/version="0.1.0"
+run/main_scene="res://scenes/main/Main.tscn"
+config/features=PackedStringArray("4.6")
+config/icon="res://assets/sprites/icon.png"
+
+[autoload]
+
+EventBus="*res://autoloads/EventBus.gd"
+GameManager="*res://autoloads/GameManager.gd"
+SaveSystem="*res://autoloads/SaveSystem.gd"
+AudioManager="*res://autoloads/AudioManager.gd"
+BalanceConfig="*res://autoloads/BalanceConfig.gd"
+
+[debug]
+
+gdscript/warnings/unused_argument=1
+
+[gd_project]
+
+config_version=5
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+textures/vram_compression/import_s3tc_astc=true

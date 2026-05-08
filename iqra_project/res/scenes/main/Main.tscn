@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://c5h7kxf4z1m2"]
+
+[ext_resource type="Script" path="res://scenes/main/Main.gd" id="1"]
+
+[node name="Main" type="Node2D"]
+script = res://scenes/main/Main.gd

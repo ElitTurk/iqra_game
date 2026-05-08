@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://xy5a8c9d2f1z"]
+
+[ext_resource type="Script" path="res://scenes/enemies/enemy_types/Zulmani.gd" id="1"]
+
+[node name="Zulmani" type="Node2D"]
+script = res://scenes/enemies/enemy_types/Zulmani.gd

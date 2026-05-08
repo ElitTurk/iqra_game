@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmy5bwx3m3lhp"]
+
+[ext_resource type="Script" path="res://scenes/ui/PauseMenu.gd" id="1"]
+
+[node name="PauseMenu" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+modulate = Color(0.5, 0.5, 0.5, 1)
+script = res://scenes/ui/PauseMenu.gd
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -100.0
+offset_right = 100.0
+offset_bottom = 100.0
+alignment = 1
+
+[node name="Title" type="Label" parent="VBoxContainer"]
+text = "PAUSED"
+custom_font_sizes/font_size = 48
+alignment = 1
+
+[node name="ResumeButton" type="Button" parent="VBoxContainer"]
+text = "Devam Et"
+custom_font_sizes/font_size = 24
+
+[node name="SaveButton" type="Button" parent="VBoxContainer"]
+text = "Kaydet"
+custom_font_sizes/font_size = 24
+
+[node name="SettingsButton" type="Button" parent="VBoxContainer"]
+text = "Ayarlar"
+custom_font_sizes/font_size = 24
+
+[node name="MenuButton" type="Button" parent="VBoxContainer"]
+text = "Ana Menüye Dön"
+custom_font_sizes/font_size = 24

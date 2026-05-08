@@ -1,0 +1,73 @@
+[gd_scene load_steps=2 format=3 uid="uid://dnz5iwhby7wyp"]
+
+[ext_resource type="Script" path="res://scenes/ui/HUD.gd" id="1"]
+
+[node name="HUD" type="HBoxContainer"]
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.1
+margin_left = 10.0
+margin_top = 10.0
+margin_right = -10.0
+margin_bottom = -10.0
+script = res://scenes/ui/HUD.gd
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+margin_right = 200.0
+margin_bottom = 100.0
+size_flags_horizontal = 2
+
+[node name="LevelLabel" type="Label" parent="VBoxContainer"]
+text = "Level: 1"
+custom_font_sizes/font_size = 24
+
+[node name="HPContainer" type="HBoxContainer" parent="VBoxContainer"]
+margin_top = 32.0
+margin_right = 200.0
+margin_bottom = 64.0
+
+[node name="HPLabel" type="Label" parent="VBoxContainer/HPContainer"]
+text = "100 / 100"
+custom_font_sizes/font_size = 16
+
+[node name="HPBar" type="ProgressBar" parent="VBoxContainer/HPContainer"]
+margin_left = 100.0
+margin_right = 200.0
+margin_bottom = 32.0
+value = 100.0
+
+[node name="ManaContainer" type="HBoxContainer" parent="VBoxContainer"]
+margin_top = 64.0
+margin_right = 200.0
+margin_bottom = 96.0
+
+[node name="ManaLabel" type="Label" parent="VBoxContainer/ManaContainer"]
+text = "50 / 50"
+custom_font_sizes/font_size = 16
+
+[node name="ManaBar" type="ProgressBar" parent="VBoxContainer/ManaContainer"]
+margin_left = 100.0
+margin_right = 200.0
+margin_bottom = 32.0
+value = 100.0
+
+[node name="NotificationContainer" type="VBoxContainer" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -20.0
+offset_right = 50.0
+offset_bottom = 20.0
+margin_left = 500.0
+margin_top = 50.0
+
+[node name="NotificationLabel" type="Label" parent="NotificationContainer"]
+text = ""
+custom_font_sizes/font_size = 20
+alignment = 1
+visible = false
+
+[node name="NotificationTimer" type="Timer" parent="NotificationContainer"]
